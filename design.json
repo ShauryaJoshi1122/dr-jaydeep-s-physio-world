@@ -1,0 +1,48 @@
+{
+  "niche": "physiotherapy",
+  "tone": "professional, healing, trusted",
+  "tagline": "Move better, live better every day",
+  "primary_hex": "#1e3a5f",
+  "secondary_hex": "#3b82f6",
+  "accent_hex": "#f97316",
+  "surface_hex": "#f8fafc",
+  "ink_hex": "#0f172a",
+  "heading_font": "Outfit",
+  "body_font": "Plus Jakarta Sans",
+  "border_radius": "rounded-2xl",
+  "shadow_style": "shadow-lg shadow-slate-900/5",
+  "brand_initial": "DJ",
+  "services": [
+    {
+      "name": "Manual Therapy",
+      "short": "Hands-on treatment to reduce pain and improve mobility",
+      "benefit": "Restore natural movement patterns quickly"
+    },
+    {
+      "name": "Sports Rehabilitation",
+      "short": "Structured recovery programs for athletes and active individuals",
+      "benefit": "Safe return to peak performance levels"
+    },
+    {
+      "name": "Posture Correction",
+      "short": "Ergonomic assessment and corrective exercises for daily posture",
+      "benefit": "Reduce chronic pain from desk work and device use"
+    },
+    {
+      "name": "Joint Mobilization",
+      "short": "Gentle techniques to improve joint range of motion",
+      "benefit": "Decrease stiffness and increase flexibility"
+    },
+    {
+      "name": "Pain Management",
+      "short": "Multimodal approach combining therapy and education",
+      "benefit": "Long-term relief without dependency on medication"
+    },
+    {
+      "name": "Pre/Post-Surgical rehab",
+      "short": "Guided recovery protocols following orthopedic procedures",
+      "benefit": "Accelerate healing and restore function safely"
+    }
+  ],
+  "business_hours": "Mon - Sat: By Appointment / Call for Hours"
+}

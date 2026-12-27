@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Booking | Dr. Jaydeep's Physio World</title>
+  <meta name="description" content="Contact Dr. Jaydeep's Physio World. Book a session, view location, and get in touch. Move better, live better every day.">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Contact & Booking | Dr. Jaydeep's Physio World">
+  <meta property="og:description" content="Contact Dr. Jaydeep's Physio World. Book a session, view location, and get in touch.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://drjaydeepphysio.world/contact.html">
+  <meta property="og:image" content="https://example.com/og-image.jpg">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- TailwindCDN with shared config -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        colors: {
+          primary: '#1e3a5f',
+          secondary: '#3b82f6',
+          accent: '#f97316',
+          surface: '#f8fafc',
+          ink: '#0f172a',
+        },
+        fontFamily: {
+          heading: ['Outfit', 'sans-serif'],
+          sans: ['Plus Jakarta Sans', 'sans-serif'],
+        },
+      },
+    };
+  </script>
+</head>
+<body class="overflow-x-hidden">
+
+  <!-- ============================= STICKY HEADER ============================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+      <!-- Brand Mark -->
+      <div class="flex items-center gap-2">
+        <!-- Inline SVG Icon (compact) -->
+        <svg class="w-6 h-6 text-primary" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+        <span class="text-primary text-lg font-semibold">Dr. Jaydeep's Physio World</span>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-ink hover:text-primary transition-colors">Home</a>
+        <a href="about.html" class="text-slate-600 hover:text-primary transition-colors">About</a>
+        <a href="services.html" class="text-slate-600 hover:text-primary transition-colors">Services</a>
+        <a href="reviews.html" class="text-slate-600 hover:text-primary transition-colors">Reviews</a>
+        <a href="contact.html" class="text-primary font-medium">Contact</a>
+      </nav>
+
+      <!-- Right CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:097376 40005" class="relative inline-flex items-center px-4 py-2 text-sm font-medium text-primary bg-primary/10 text-primary rounded-full border border-primary/20 hover:bg-primary/5 transition-colors">
+          Call Now
+        </a>
+        <a href="contact.html" class="relative inline-flex items-center px-4 py-2 text-sm font-medium text-secondary bg-secondary/10 text-secondary rounded-full border border-secondary/20 hover:bg-secondary/5 transition-colors">
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================= MOBILE DRAWER ============================= -->
+  <div class="fixed inset-0 z-40 hidden md:hidden bg-white/95 backdrop-blur-sm" id="mobileDrawer">
+    <div class="h-full w-full max-w-md mx-auto pt-20 px-6">
+      <a href="index.html" class="text-primary text-lg font-semibold mb-8 block">Dr. Jaydeep's Physio World</a>
+      <nav class="space-y-4">
+        <a href="index.html" class="block text-ink hover:text-primary transition-colors">Home</a>
+        <a href="about.html" class="block text-ink hover:text-primary transition-colors">About</a>
+        <a href="services.html" class="block text-ink hover:text-primary transition-colors">Services</a>
+        <a href="reviews.html" class="block text-ink hover:text-primary transition-colors">Reviews</a>
+        <a href="contact.html" class="block text-primary font-medium">Contact</a>
+      </nav>
+      <div class="mt-8 pt-8 border-t border-slate-200/30">
+        <a href="tel:097376 40005" class="text-primary inline-block">Call Now: 097376 40005</a>
+        <a href="https://wa.me/919737640005" class="text-secondary inline-block mt-2">WhatsApp: 919737640005</a>
+      </div>
+    </div>
+  </div>
+
+  <button class="fixed bottom-6 right-6 w-12 h-12 bg-primary rounded-full flex items-center justify-center shadow-lg shadow-slate-900/5 text-white" id="mobileMenuBtn" aria-label="Open menu">
+    <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" id="menuIcon">
+      <path d="M3 6h18M3 12h18M3 18h18"/>
+    </svg>
+    <svg class="w-6 h-6 absolute -top-1 -right-1 text-red-500" viewBox="0 0 24 24" fill="currentColor" id="closeIcon" style="display:none;">
+      <path d="M18 6L6 18M6 6l12 12"/>
+    </svg>
+  </button>
+
+  <!-- ============================= HERO SECTION ============================= -->
+  <section class="pt-20 pb-16 md:pt-32 md:pb-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="text-sm text-slate-500 uppercase tracking-wider mb-4">Get in Touch</p>
+          <h1 class="text-5xl md:text-6xl font-bold text-primary leading-tight">Contact &amp; Booking</h1>
+          <p class="text-lg text-slate-600 mt-4">Move better, live better every day</p>
+          <p class="mt-6 text-slate-600">Have questions or ready to book? Use the form below or reach us directly.</p>
+        </div>
+        <div class="relative">
+          <!-- Floating WhatsApp Button (bottom-right) -->
+          <a href="https://wa.me/919737640005" target="_blank" rel="noopener" class="fixed bottom-6 right-6 w-14 h-14 bg-green-500 rounded-full flex items-center justify-center shadow-2xl shadow-slate-900/5 hover:shadow-2xl transition-shadow z-20">
+            <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M13.89 2H5.1C3.86 2 3 2.88 3 3.89V21c0 1.1.9 2 2 2h8.11l5.85 5.85 1.42-1.42L13.89 2zM13.78 5.1L5.94 12.94 5.5 13.3l-1.06-1.06L13.78 5.1zM2 13.89v8.11c0 1.1.9 2 2 2h2.1l3.2 3.2 1.48-1.48L2 13.89zM5.1 13.78l1.48 1.48L12.94 5.94 13.38 5.5 13.78 5.1l1.06 1.06L5.1 5.1z"/>
+            </svg>
+          </a>
+          <!-- Google Maps Embed -->
+          <div class="mt-8">
+            <iframe 
+              width="100%" 
+              height="400" 
+              style="border:0" 
+              loading="lazy" 
+              allowfullscreen 
+              referrerpolicy="no-referrer-when-downgrade" 
+              src="https://maps.google.com/maps?q=Dr.%20Jaydeep's%20Physio%20World%202nd%20floor%2C%20Raj%20Complex%2C%20Nana%20Mava%20Rd%2C%20near%20Icici%20Bank%2C%20Jay%20Park%2C%20Rajnagar%20Chowk%2C%20Rajkot%2C%20Gujarat%20360001&output=embed">
+            </iframe>
+            <p class="mt-4 text-center text-sm text-slate-500">
+              <a href="https://www.google.com/maps/place/Dr.+Jaydeep's+Physio+World/data!4m7!3m6!1s0x3959ca3f1199cfc5:0x656d5c0c96c5adb!8m2!3d22.279649!4d70.7836199!16s%2Fg%2F11g8wddd_p" target="_blank" rel="noopener" class="text-primary hover:underline">Open in Google Maps</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= QUICK ACTION CARDS ============================= -->
+  <section class="py-16 bg-surface">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-2 gap-6 md:grid-cols-4">
+        <!-- Click-to-Call Card -->
+        <a href="tel:097376 40005" class="group block p-6 bg-white rounded-2xl shadow-slate-900/5 hover:shadow-lg transition-shadow flex flex-col items-center gap-2">
+          <svg class="w-6 h-6 text-primary group-hover:text-secondary transition-colors" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M22 19a2 2 0 01-2 2H3a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 19z"/>
+            <path d="M12 5v14M12 1a11 11 0 100 22"/>
+          </svg>
+          <div>
+            <p class="text-sm font-medium text-ink">Call Now</p>
+            <p class="text-xs text-slate-400">097376 40005</p>
+          </div>
+        </a>
+
+        <!-- WhatsApp Card -->
+        <a href="https://wa.me/919737640005" target="_blank" rel="noopener" class="group block p-6 bg-white rounded-2xl shadow-slate-900/5 hover:shadow-lg transition-shadow flex flex-col items-center gap-2">
+          <svg class="w-6 h-6 text-green-600 group-hover:text-secondary transition-colors" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M13.89 2H5.1C3.86 2 3 2.88 3 3.89V21c0 1.1.9 2 2 2h8.11l5.85 5.85 1.42-1.42L13.89 2zM13.78 5.1L5.94 12.94 5.5 13.3l-1.06-1.06L13.78 5.1zM2 13.89v8.11c0 1.1.9 2 2 2h2.1l3.2 3.2 1.48-1.48L2 13.89zM5.1 13.78l1.48 1.48L12.94 5.94 13.38 5.5 13.78 5.1l1.06 1.06L5.1 5.1z"/>
+          </svg>
+          <div>
+            <p class="text-sm font-medium text-ink">WhatsApp</p>
+            <p class="text-xs text-slate-400">919737640005</p>
+          </div>
+        </a>
+
+        <!-- Hours Card -->
+        <div class="p-6 bg-white rounded-2xl shadow-slate-900/5">
+          <p class="text-sm font-medium text-ink">Business Hours</p>
+          <p class="text-xs text-slate-400 mt-1">Mon - Sat: By Appointment / Call for Hours</p>
+        </div>
+
+        <!-- Address Card -->
+        <div class="p-6 bg-white rounded-2xl shadow-slate-900/5">
+          <p class="text-sm font-medium text-ink">Address</p>
+          <p class="text-xs text-slate-400 mt-1">2nd floor, Raj Complex, Nana Mava Rd, near Icici Bank, Jay Park, Rajnagar Chowk, Rajkot, Gujarat 360001</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= BOOKING / INQUIRY FORM ============================= -->
+  <section class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-12 items-start">
+        <div>
+          <p class="text-sm text-slate-500 uppercase tracking-wider mb-4">Book Your Session</p>
+          <h2 class="text-3xl md:text-4xl font-bold text-primary leading-tight mb-6">Send Us a Message</h2>
+          <form id="bookingForm" novalidate>
+            <div class="grid grid-cols-2 gap-6 mb-6">
+              <div>
+                <label for="fullName" class="block text-sm font-medium text-ink mb-2">Full Name</label>
+                <input type="text" id="fullName" name="fullName" required class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-primary focus-outline-none placeholder-slate-400 transition-colors" placeholder="Your full name">
+              </div>
+              <div>
+                <label for="phone" class="block text-sm font-medium text-ink mb-2">Phone Number</label>
+                <input type="tel" id="phone" name="phone" class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-primary focus-outline-none placeholder-slate-400 transition-colors" placeholder="Your phone number">
+              </div>
+            </div>
+
+            <div class="mb-6">
+              <label for="service" class="block text-sm font-medium text-ink mb-2">Service Required</label>
+              <select id="service" name="service" class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-primary focus-outline-none appearance-none cursor-pointer">
+                <option value="" disabled selected>Select a service</option>
+                <option value="Manual Therapy">Manual Therapy</option>
+                <option value="Sports Rehabilitation">Sports Rehabilitation</option>
+                <option value="Posture Correction">Posture Correction</option>
+                <option value="Joint Mobilization">Joint Mobilization</option>
+                <option value="Pain Management">Pain Management</option>
+                <option value="Pre/Post-Surgical rehab">Pre/Post-Surgical rehab</option>
+              </select>
+            </div>
+
+            <div class="mb-6">
+              <label for="dateTime" class="block text-sm font-medium text-ink mb-2">Preferred Date &amp; Time</label>
+              <input type="datetime-local" id="dateTime" name="dateTime" class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-primary focus-outline-none placeholder-slate-400 transition-colors">
+            </div>
+
+            <div>
+              <label for="message" class="block text-sm font-medium text-ink mb-2">Message</label>
+              <textarea id="message" name="message" rows="4" class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-primary focus-outline-none resize-none placeholder-slate-400 transition-colors" placeholder="Anything else we should know?"></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-4 bg-primary text-white font-medium text-sm rounded-xl hover:bg-secondary hover:text-primary transition-colors">
+              Submit Request
+            </button>
+          </form>
+        </div>
+        <div class="lg:hidden hidden">
+          <!-- Mobile-only summary of contact info -->
+          <div class="p-6 bg-white rounded-2xl shadow-slate-900/5">
+            <p class="text-sm font-medium text-ink">Contact Us</p>
+            <p class="mt-2 text-primary">Call: 097376 40005</p>
+            <p class="mt-2 text-secondary">WhatsApp: 919737640005</p>
+            <p class="mt-2 text-slate-500">Address: 2nd floor, Raj Complex, Nana Mava Rd, near Icici Bank, Jay Park, Rajnagar Chowk, Rajkot, Gujarat 360001</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= FOOTER ============================= -->
+  <footer class="bg-ink text-white py-16 border-t border-slate-900/10">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-2 gap-12 md:grid-cols-5">
+        <div class="col-span-2">
+          <div class="flex items-center gap-2 mb-4">
+            <svg class="w-6 h-6 text-primary" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+            <span class="text-primary text-lg font-semibold">Dr. Jaydeep's Physio World</span>
+          </div>
+          <p class="text-slate-400 text-sm">Move better, live better every day. Physiotherapy center dedicated to helping you regain mobility and live pain-free.</p>
+        </div>
+        <div>
+          <h4 class="text-sm font-medium text-white mb-4">Quick Links</h4>
+          <ul class="space-y-3 text-slate-400 text-sm">
+            <li><a href="index.html" class="hover:text-primary transition-colors">Home</a></li>
+            <li><a href="about.html" class="hover:text-primary transition-colors">About</a></li>
+            <li><a href="services.html" class="hover:text-primary transition-colors">Services</a></li>
+            <li><a href="reviews.html" class="hover:text-primary transition-colors">Reviews</a></li>
+            <li><a href="contact.html" class="hover:text-primary transition-colors">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-sm font-medium text-white mb-4">Contact</h4>
+          <ul class="space-y-3 text-slate-400 text-sm">
+            <li>2nd floor, Raj Complex, Nana Mava Rd</li>
+            <li>near Icici Bank, Jay Park</li>
+            <li>Rajnagar Chowk, Rajkot</li>
+            <li>Gujarat 360001</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-sm font-medium text-white mb-4">Hours</h4>
+          <p class="text-slate-400 text-sm">Mon - Sat: By Appointment</p>
+          <p class="text-slate-400 text-sm">Call for Hours</p>
+        </div>
+      </div>
+      <div class="mt-8 pt-8 border-t border-slate-900/10 text-center text-slate-500 text-sm">
+        &copy; 2024 Dr. Jaydeep's Physio World. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================= BOTTOM SCRIPTS ============================= -->
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    const menuIcon = document.getElementById('menuIcon');
+    const closeIcon = document.getElementById('closeIcon');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isOpen = mobileDrawer.classList.contains('hidden');
+      if (isOpen) {
+        mobileDrawer.classList.remove('hidden');
+        menuIcon.style.display = 'none';
+        closeIcon.style.display = 'block';
+      } else {
+        mobileDrawer.classList.add('hidden');
+        menuIcon.style.display = 'block';
+        closeIcon.style.display = 'none';
+      }
+    });
+
+    // Close drawer on link click
+    mobileDrawer.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileDrawer.classList.add('hidden');
+        menuIcon.style.display = 'block';
+        closeIcon.style.display = 'none';
+      });
+    });
+  </script>
+
+  <script>
+    // IntersectionObserver scroll reveal
+    const revealables = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver(
+      entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+          }
+        });
+      },
+      {
+        threshold: 0.1,
+        // rootMargin: '0px 0px -50px 0px' // slight earlier trigger
+      }
+    );
+
+    revealables.forEach(el => {
+      el.style.opacity = '1';
+      el.style.transform = 'translateY(0)';
+      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+      observer.observe(el);
+    });
+  </script>
+
+  <script>
+    // Form submission handling
+    document.getElementById('bookingForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const fullName = document.getElementById('fullName').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const service = document.getElementById('service').value;
+      const dateTime = document.getElementById('dateTime').value;
+      const message = document.getElementById('message').value.trim();
+
+      // Basic validation
+      if (!fullName || !phone || !service || !dateTime) {
+        alert('Please fill in all required fields.');
+        return;
+      }
+
+      // Build WhatsApp pre-filled text
+      const waText = `Hello! I'm interested in booking a session.\\nName: ${fullName}\\nService: ${service}\\nPreferred Date/Time: ${dateTime}\\nMessage: ${message || ''}`;
+      const waUrl = `https://wa.me/919737640005?text=${encodeURIComponent(waText)}`;
+
+      // Show confirmation
+      const confirmationBox = document.createElement('div');
+      confirmationBox.style.position = 'fixed';
+      confirmationBox.style.top = '0';
+      confirmationBox.style.left = '0';
+      confirmationBox.style.width = '100%';
+      confirmationBox.style.height = '100%';
+      confirmationBox.style.background = 'rgba(0,0,0,0.8)';
+      confirmationBox.style.color = '#fff';
+      confirmationBox.style.display = 'flex';
+      confirmationBox.style.alignItems = 'center';
+      confirmationBox.style.justifyContent = 'center';
+      confirmationBox.style.zIndex = '9999';
+
+      confirmationBox.innerHTML = `
+        <div class="bg-white text-primary p-8 rounded-2xl shadow-lg max-w-md text-center">
+          <h3 class="text-2xl font-bold mb-4">Message Sent!</h3>
+          <p class="text-slate-600 mb-6">We'll get back to you soon.</p>
+          <p class="text-sm text-slate-500 mb-6">A WhatsApp window will open with your message pre-filled.</p>
+          <a href="${waUrl}" target="_blank" rel="noopener" class="inline-block px-6 py-3 bg-primary text-white rounded-full font-medium text-sm hover:bg-secondary transition-colors">
+            Open WhatsApp
+          </a>
+          <button class="mt-4 px-6 py-3 bg-secondary text-white rounded-full font-medium text-sm hover:bg-accent transition-colors" onclick="this.parentElement.parentElement.remove()">Close</button>
+        </div>
+      `;
+
+      document.body.appendChild(confirmationBox);
+
+      // Open WhatsApp in new tab
+      window.open(waUrl, '_blank');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Dr. Jaydeep's Physio World</title>
+  <meta name="description" content="Learn about Dr. Jaydeep's Physio World - our mission, values, and commitment to helping you move better and live better. Professional physiotherapy services in Rajkot, Gujarat.">
+  
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="About Us | Dr. Jaydeep's Physio World">
+  <meta property="og:description" content="Learn about Dr. Jaydeep's Physio World - our mission, values, and commitment to helping you move better and live better.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://example.com/about.html">
+  <meta property="og:image" content="https://example.com/images/logo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About Us | Dr. Jaydeep's Physio World">
+  <meta name="twitter:description" content="Learn about Dr. Jaydeep's Physio World - our mission, values, and commitment to helping you move better and live better.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1e3a5f',
+            secondary: '#3b82f6',
+            accent: '#f97316',
+            surface: '#f8fafc',
+            ink: '#0f172a',
+          },
+          fontFamily: {
+            heading: ['Outfit', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="overflow-x-hidden bg-surface text-ink font-sans">
+
+  <!-- ========================= STICKY HEADER ========================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur-sm">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Brand Mark -->
+      <div class="flex items-center gap-2">
+        <!-- Inline SVG Brand Icon -->
+        <svg class="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+        <span class="text-xl font-bold tracking-tight">Dr. Jaydeep's Physio World</span>
+      </div>
+      
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-slate-600 hover:text-primary transition-colors font-medium">Home</a>
+        <a href="about.html" class="text-primary font-medium relative after:absolute after:block after:w-full after:h-0.5 after:bg-primary after:bottom-0 after:left-0 after:transition-after about:after:duration-300">About</a>
+        <a href="services.html" class="text-slate-600 hover:text-primary transition-colors font-medium">Services</a>
+        <a href="reviews.html" class="text-slate-600 hover:text-primary transition-colors font-medium">Reviews</a>
+        <a href="contact.html" class="text-slate-600 hover:text-primary transition-colors font-medium">Contact</a>
+      </nav>
+      
+      <!-- CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="contact.html" class="inline-flex items-center gap-2 px-4 py-2 border border-accent text-accent text-sm font-medium rounded-full hover:bg-accent/10 transition-all">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M17 21v-2a4 4 0 0 0-1-3.85-4.1-4.1 0 0 0-2.92-2H14a4.1 4.1 0 0 0-2.92 2A4 4 0 0 0 17 21z"/>
+            <circle cx="12" cy="7" r="4"/>
+          </svg>
+          Book Visit
+        </a>
+        <a href="tel:097376 40005" class="inline-flex items-center gap-2 px-4 py-2 bg-primary text-white text-sm font-medium rounded-full hover:bg-primary/90 transition-all">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 1 19.79 19.79 0 0 1-8.63-3.02 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.02-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.32 8.08 8.08 0 0 0 2.81.7 2 2 0 0 1 2.31-.45 12.84 12.84 0 0 0 2.81-.7 2 2 0 0 1 1.72-2h3a2 2 0 0 1 2 1.72v3"/>
+          </svg>
+          Call Now
+        </a>
+      </div>
+    </div>
+    
+    <!-- Mobile Hamburger -->
+    <button id="mobileMenuBtn" class="md:hidden p-2" aria-controls="mobileMenu" aria-expanded="false">
+      <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M3 12l2-2m0 0l2-2m-2 2l2 2m2-2l2 2"/>
+      </svg>
+    </button>
+  </header>
+
+  <!-- ========================= MOBILE DRAWER ========================= -->
+  <div id="mobileMenu" class="fixed inset-0 z-40 hidden bg-white/95 backdrop-blur-sm transform translate-x-full transition-transform duration-300">
+    <div class="flex flex-col h-full p-6 pt-14">
+      <button id="mobileCloseBtn" class="absolute top-4 right-4 text-primary hover:text-accent transition-colors" aria-label="Close menu">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+      <nav class="flex flex-col gap-4">
+        <a href="index.html" class="text-ink font-medium text-lg hover:text-primary transition-colors">Home</a>
+        <a href="about.html" class="text-primary font-medium text-lg hover:text-accent transition-colors">About</a>
+        <a href="services.html" class="text-ink font-medium text-lg hover:text-primary transition-colors">Services</a>
+        <a href="reviews.html" class="text-ink font-medium text-lg hover:text-primary transition-colors">Reviews</a>
+        <a href="contact.html" class="text-ink font-medium text-lg hover:text-primary transition-colors">Contact</a>
+      </nav>
+      <div class="mt-auto pt-4">
+        <a href="contact.html" class="inline-flex items-center gap-2 px-4 py-2 border border-accent text-accent text-sm font-medium rounded-full hover:bg-accent/10 transition-all">
+          Book Visit
+        </a>
+        <a href="tel:097376 40005" class="inline-flex items-center gap-2 mt-2 px-4 py-2 bg-primary text-white text-sm font-medium rounded-full hover:bg-primary/90 transition-all">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 1 19.79 19.79 0 0 1-8.63-3.02 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.02-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.32 8.08 8.08 0 0 0 2.81.7 2 2 0 0 1 2.31-.45 12.84 12.84 0 0 0 2.81-.7 2 2 0 0 1 1.72-2h3a2 2 0 0 1 2 1.72v3"/>
+          </svg>
+          Call Now
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================= HERO SECTION ========================= -->
+  <section class="pt-32 md:pt-48 pb-24 bg-gradient-to-b from-primary via-secondary/10 to-surface min-h-screen">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <div class="inline-flex items-center gap-2 mb-4">
+        <svg class="w-5 h-5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+        <span class="text-xs font-medium uppercase tracking-wider text-accent">Move Better</span>
+      </div>
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-ink mb-4">Dr. Jaydeep's Physio World</h1>
+      <p class="text-xl md:text-2xl text-slate-600 max-w-2xl mx-auto leading-relaxed">"Move better, live better every day"</p>
+    </div>
+  </section>
+
+  <!-- ========================= BUSINESS STORY ========================= -->
+  <main class="max-w-7xl mx-auto px-6 py-24">
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-ink mb-6">Our Story</h2>
+        <p class="text-base md:text-lg leading-relaxed text-slate-600 mb-6">
+          Dr. Jaydeep's Physio World was founded with a single mission: to help people move better and live better every day. Our journey began with a commitment to provide compassionate, evidence-based physiotherapy care that addresses the root cause of pain and dysfunction.
+        </p>
+        <p class="text-base md:text-lg leading-relaxed text-slate-600 mb-6">
+          Located in the heart of Rajkot, Gujarat, our clinic has become a trusted destination for individuals seeking relief from pain, recovery from injury, and improvement in physical function. We believe that everyone deserves to move freely and live life to the fullest.
+        </p>
+        <p class="text-base md:text-lg leading-relaxed text-slate-600">
+          Our team combines clinical expertise with a patient-centered approach, ensuring that each treatment plan is tailored to the unique needs and goals of every individual who walks through our doors.
+        </p>
+      </div>
+      <div class="relative">
+        <div class="absolute -inset-4 bg-primary/10 border-2 border-primary/20 rounded-3xl opacity-80"></div>
+        <div class="relative z-10 p-6 rounded-2xl bg-surface border border-slate-200">
+          <h3 class="text-xl font-semibold tracking-tight text-ink mb-3">Our Mission</h3>
+          <p class="text-sm text-slate-500 leading-relaxed">To empower every patient with the knowledge, tools, and treatment they need to achieve lasting mobility and wellness.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ========================= STANDARDS GRID ========================= -->
+  <section class="py-24 bg-surface">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-ink mb-4">Standards & Quality</h2>
+        <p class="text-base text-slate-500">We maintain the highest standards of hygiene, quality, and craftsmanship in every aspect of our practice.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <!-- Card 1 -->
+        <article class="group rounded-2xl bg-white p-6 border border-slate-200 hover:border-primary transition-all hover:shadow-lg hover:shadow-slate-900/5">
+          <div class="w-12 h-12 flex items-center justify-center rounded-xl bg-primary/10 mb-4">
+            <svg class="w-6 h-6 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <h3 class="font-semibold tracking-tight text-ink mb-2">Hygiene Standards</h3>
+          <p class="text-sm text-slate-500">Sterilized equipment and sanitized treatment areas after every patient session.</p>
+        </article>
+        
+        <!-- Card 2 -->
+        <article class="group rounded-2xl bg-white p-6 border border-slate-200 hover:border-primary transition-all hover:shadow-lg hover:shadow-slate-900/5">
+          <div class="w-12 h-12 flex items-center justify-center rounded-xl bg-primary/10 mb-4">
+            <svg class="w-6 h-6 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+              <path d="M3 11h18"/>
+            </svg>
+          </div>
+          <h3 class="font-semibold tracking-tight text-ink mb-2">Quality Craftsmanship</h3>
+          <p class="text-sm text-slate-500">Evidence-based treatment techniques performed by skilled physiotherapy professionals.</p>
+        </article>
+        
+        <!-- Card 3 -->
+        <article class="group rounded-2xl bg-white p-6 border border-slate-200 hover:border-primary transition-all hover:shadow-lg hover:shadow-slate-900/5">
+          <div class="w-12 h-12 flex items-center justify-center rounded-xl bg-primary/10 mb-4">
+            <svg class="w-6 h-6 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+              <line x1="9" y1="9" x2="9.01" y2="9"/>
+              <line x1="15" y1="9" x2="15.01" y2="9"/>
+            </svg>
+          </div>
+          <h3 class="font-semibold tracking-tight text-ink mb-2">Patient Safety</h3>
+          <p class="text-sm text-slate-500">Comprehensive assessment and personalized treatment plans for optimal outcomes.</p>
+        </article>
+        
+        <!-- Card 4 -->
+        <article class="group rounded-2xl bg-white p-6 border border-slate-200 hover:border-primary transition-all hover:shadow-lg hover:shadow-slate-900/5">
+          <div class="w-12 h-12 flex items-center justify-center rounded-xl bg-primary/10 mb-4">
+            <svg class="w-6 h-6 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+              <path d="M2 17l10 5 10-5"/>
+              <path d="M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <h3 class="font-semibold tracking-tight text-ink mb-2">Trusted Care</h3>
+          <p class="text-sm text-slate-500">5.0 rating from 250+ reviews, building trust through consistent, compassionate care.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= TEAM & FACILITY ========================= -->
+  <section class="py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-ink mb-4">Team & Facility</h2>
+        <p class="text-base text-slate-500">A dedicated team committed to your recovery and wellness.</p>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Team Card 1 -->
+        <article class="rounded-2xl bg-white p-6 border border-slate-200 hover:border-primary transition-all hover:shadow-lg hover:shadow-slate-900/5">
+          <div class="w-16 h-16 flex items-center justify-center rounded-2xl bg-primary/10 mb-4">
+            <svg class="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="8" y1="12" x2="7" y2="12"/>
+              <line x1="16" y1="12" x2="15" y2="12"/>
+              <line x1="12" y1="8" x2="12" y2="7"/>
+              <line x1="12" y1="16" x2="12" y2="20"/>
+            </svg>
+          </div>
+          <h3 class="font-semibold tracking-tight text-ink mb-2">Lead Specialist</h3>
+          <p class="text-sm text-slate-500">Dr. Jaydeep - Senior Physiotherapist with extensive clinical experience in musculoskeletal rehabilitation and sports injury management.</p>
+        </article>
+        
+        <!-- Team Card 2 -->
+        <article class="rounded-2xl bg-white p-6 border border-slate-200 hover:border-primary transition-all hover:shadow-lg hover:shadow-slate-900/5">
+          <div class="w-16 h-16 flex items-center justify-center rounded-2xl bg-primary/10 mb-4">
+            <svg class="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 0 0-1-3.85-4.1-4.1 0 0 0-2.92-2H14a4.1 4.1 0 0 0-2.92 2A4 4 0 0 0 17 21z"/>
+              <circle cx="12" cy="7" r="4"/>
+            </svg>
+          </div>
+          <h3 class="font-semibold tracking-tight text-ink mb-2">Client Care Team</h3>
+          <p class="text-sm text-slate-500">Friendly staff dedicated to making your experience comfortable, welcoming, and stress-free from arrival to departure.</p>
+        </article>
+        
+        <!-- Team Card 3 -->
+        <article class="rounded-2xl bg-white p-6 border border-slate-200 hover:border-primary transition-all hover:shadow-lg hover:shadow-slate-900/5">
+          <div class="w-16 h-16 flex items-center justify-center rounded-2xl bg-primary/10 mb-4">
+            <svg class="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="6" width="20" height="14" rx="2" ry="2"/>
+              <line x1="8" y1="6" x2="8" y2="16"/>
+              <line x1="16" y1="6" x2="16" y2="16"/>
+            </svg>
+          </div>
+          <h3 class="font-semibold tracking-tight text-ink mb-2">Operations</h3>
+          <p class="text-sm text-slate-500">Efficient clinic management ensuring smooth appointments, timely treatments, and a well-organized facility for optimal patient experience.</p>
+        </article>
+        
+        <!-- Facility Card 1 -->
+        <article class="rounded-2xl bg-white p-6 border border-slate-200 hover:border-primary transition-all hover:shadow-lg hover:shadow-slate-900/5">
+          <div class="w-16 h-16 flex items-center justify-center rounded-2xl bg-primary/10 mb-4">
+            <svg class="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <line x1="9" y1="12" x2="9.01" y2="12"/>
+              <line x1="15" y1="12" x2="15.01" y2="12"/>
+            </svg>
+          </div>
+          <h3 class="font-semibold tracking-tight text-ink mb-2">Modern Clinic</h3>
+          <p class="text-sm text-slate-500">Purpose-built physiotherapy facility with treatment rooms, exercise area, and advanced rehabilitation equipment.</p>
+        </article>
+        
+        <!-- Facility Card 2 -->
+        <article class="rounded-2xl bg-white p-6 border border-slate-200 hover:border-primary transition-all hover:shadow-lg hover:shadow-slate-900/5">
+          <div class="w-16 h-16 flex items-center justify-center rounded-2xl bg-primary/10 mb-4">
+            <svg class="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+          </div>
+          <h3 class="font-semibold tracking-tight text-ink mb-2">Accessible Location</h3>
+          <p class="text-sm text-slate-500">Conveniently located at 2nd floor, Raj Complex, Nana Mava Road, Rajkot - easily reachable from all parts of the city.</p>
+        </article>
+        
+        <!-- Facility Card 3 -->
+        <article class="rounded-2xl bg-white p-6 border border-slate-200 hover:border-primary transition-all hover:shadow-lg hover:shadow-slate-900/5">
+          <div class="w-16 h-16 flex items-center justify-center rounded-2xl bg-primary/10 mb-4">
+            <svg class="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+          </div>
+          <h3 class="font-semibold tracking-tight text-ink mb-2">Patient-Centered</h3>
+          <p class="text-sm text-slate-500">Personalized care plans tailored to individual needs, goals, and lifestyle requirements for optimal recovery.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= CTA SECTION ========================= -->
+  <section class="py-24 bg-gradient-to-b from-primary to-secondary/10">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <div class="inline-flex items-center gap-2 mb-6">
+        <svg class="w-5 h-5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        </svg>
+        <span class="text-xs font-medium uppercase tracking-wider text-accent">Get Started</span>
+      </div>
+      <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-white mb-4">Ready to Move Better?</h2>
+      <p class="text-lg text-white/80 mb-8 max-w-2xl mx-auto">Take the first step toward better health and mobility. Our expert team is here to guide you on your journey to recovery and wellness.</p>
+      <div class="flex flex-col sm:flex-row gap-3 justify-center">
+        <a href="services.html" class="inline-flex items-center gap-2 px-8 py-3 bg-white text-primary text-sm font-medium rounded-full hover:bg-slate-200 transition-all">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+          View Services
+        </a>
+        <a href="contact.html" class="inline-flex items-center gap-2 px-8 py-3 bg-white/20 text-white text-sm font-medium rounded-full hover:bg-white/30 transition-all">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 1 19.79 19.79 0 0 1-8.63-3.02 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.02-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.32 8.08 8.08 0 0 0 2.81.7 2 2 0 0 1 2.31-.45 12.84 12.84 0 0 0 2.81-.7 2 2 0 0 1 1.72-2h3a2 2 0 0 1 2 1.72v3"/>
+          </svg>
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= FOOTER ========================= -->
+  <footer class="bg-ink text-white py-16 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 mb-12">
+        <!-- Brand -->
+        <div class="col-span-1">
+          <div class="flex items-center gap-2 mb-4">
+            <svg class="w-8 h-8 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+            <span class="text-xl font-bold">Dr. Jaydeep's Physio World</span>
+          </div>
+          <p class="text-slate-400 text-sm">Trusted physiotherapy care since establishment, helping patients move better and live better every day.</p>
+        </div>
+        
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-semibold tracking-tight mb-3">Quick Links</h4>
+          <nav class="space-y-2">
+            <a href="index.html" class="text-slate-400 hover:text-primary transition-colors text-sm">Home</a>
+            <a href="about.html" class="text-slate-400 hover:text-primary transition-colors text-sm">About</a>
+            <a href="services.html" class="text-slate-400 hover:text-primary transition-colors text-sm">Services</a>
+            <a href="reviews.html" class="text-slate-400 hover:text-primary transition-colors text-sm">Reviews</a>
+            <a href="contact.html" class="text-slate-400 hover:text-primary transition-colors text-sm">Contact</a>
+          </nav>
+        </div>
+        
+        <!-- Address -->
+        <div>
+          <h4 class="font-semibold tracking-tight mb-3">Address</h4>
+          <p class="text-slate-400 text-sm">
+            2nd floor, Raj Complex,<br>
+            Nana Mava Rd, near Icici Bank,<br>
+            Jay Park, Rajnagar Chowk,<br>
+            Rajkot, Gujarat 360001
+          </p>
+        </div>
+        
+        <!-- Contact -->
+        <div>
+          <h4 class="font-semibold tracking-tight mb-3">Contact</h4>
+          <p class="text-slate-400 text-sm">
+            <span class="font-medium">Phone:</span> 097376 40005<br>
+            <span class="font-medium">WhatsApp:</span> 919737640005
+          </p>
+        </div>
+        
+        <!-- Hours -->
+        <div>
+          <h4 class="font-semibold tracking-tight mb-3">Business Hours</h4>
+          <p class="text-slate-400 text-sm">Mon - Sat: By Appointment / Call for Hours</p>
+        </div>
+      </div>
+      
+      <!-- Copyright -->
+      <div class="pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-slate-500 text-sm">
+        <p>&copy; 2024 Dr. Jaydeep's Physio World. All rights reserved.</p>
+        <nav class="flex gap-4">
+          <a href="index.html" class hover:text-primary transition-colors">Home</a>
+          <a href="about.html" class hover:text-primary transition-colors">About</a>
+          <a href="services.html" class hover:text-primary transition-colors">Services</a>
+          <a href="reviews.html" class hover:text-primary transition-colors">Reviews</a>
+          <a href="contact.html" class hover:text-primary transition-colors">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================= SCRIPTS ========================= -->
+  <script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileCloseBtn = document.getElementById('mobileCloseBtn');
+    const html = document.documentElement;
+
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.remove('translate-x-full');
+        mobileMenu.classList.add('translate-x-0');
+        html.style.overflow = 'hidden';
+        mobileMenuBtn.setAttribute('aria-expanded', 'true');
+      });
+    }
+
+    if (mobileCloseBtn && mobileMenu) {
+      mobileCloseBtn.addEventListener('click', () => {
+        mobileMenu.classList.add('translate-x-full');
+        mobileMenu.classList.remove('translate-x-0');
+        html.style.overflow = '';
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    }
+
+    // Close mobile menu on link click
+    const mobileLinks = mobileMenu.querySelectorAll('a');
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('translate-x-full');
+        mobileMenu.classList.remove('translate-x-0');
+        html.style.overflow = '';
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+  </script>
+  
+  <script>
+    // IntersectionObserver for scroll reveal
+    const observerOptions = {
+      root: null,
+      rootMargin: '0px',
+      threshold: 0.1
+    };
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, observerOptions);
+
+    // Reveal all sections and cards that need reveal
+    document.addEventListener('DOMContentLoaded', () => {
+      const revealElements = document.querySelectorAll('section > div, .card, article');
+      revealElements.forEach(el => {
+        el.style.opacity = '1';
+        el.style.transform = 'translateY(0)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        revealObserver.observe(el);
+      });
+    });
+  </script>
+
+  <script>
+    // Floating WhatsApp button
+    const whatsappUrl = 'https://wa.me/919737640005';
+    const waButton = document.createElement('a');
+    
+    waButton.href = whatsappUrl;
+    waButton.className = 'fixed bottom-6 right-6 z-50 bg-green-500 text-white p-5 rounded-full hover:bg-green-600 transition-all shadow-lg shadow-slate-900/10';
+    waButton.innerHTML = '<svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M13.897 6.005c-.56-.29-1.191-.053-1.581.383l-2.318 1.061c-.405.186-.67.553-.67.956v6.225c0 .403.265.77.67.956l2.318 1.061c.39.179.851.028 1.191-.383l3.905-2.227c.582-.332.582-.837 0-1.169l-3.905-2.227zM12 20.789l5.668-3.237L12 17.41l-5.668-3.237 1.328-7.486-6.996 4.007L12 5.69l6.996 4.007-1.328 7.486z"/></svg>';
+    waButton.ariaLabel = 'WhatsApp us';
+    waButton.title = 'WhatsApp us';
+    
+    document.body.appendChild(waButton);
+  </script>
+</body>
+</html>
